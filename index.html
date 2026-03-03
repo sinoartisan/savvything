@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="悟匠科技 - 北京悟匠科技有限公司 - 为企业提供全方位的数字化转型解决方案，让科技赋能业务，创造更大价值。" />
+    <meta name="keywords" content="悟匠科技,数字化转型,AI技术,互联网平台,定制化开发,小程序开发" />
+    <meta name="author" content="北京悟匠科技有限公司" />
+    
+    <!-- 安全相关meta标签 -->
+    <meta http-equiv="X-XSS-Protection" content="1; mode=block" />
+    <meta http-equiv="X-Content-Type-Options" content="nosniff" />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+    
+    <!-- 注意：Strict-Transport-Security 和 CSP 由 nginx 服务器配置控制，
+         不在 HTML meta 标签中设置，以避免在 HTTP 环境下出现问题 -->
+    
+    <!-- PWA相关 -->
+    <link rel="manifest" href="/manifest.json" />
+    <meta name="theme-color" content="#2563eb" />
+    
+    <!-- 预加载关键资源 -->
+    <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" as="style" />
+    <link rel="modulepreload" href="/src/main.tsx" />
+    
+    <title>悟匠科技-科技赋能商业、智领未来发展</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+      integrity="sha512-5Hs3dF2AEPkpNAR7UiOHba+lRSJNeM2ECkwxUIxC1Q/FLycGTbNdBkvr42fi8bRmIcHDTV2diPX4q212p5oFA=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    
+    <!-- 优化DNS预解析 -->
+    <link rel="dns-prefetch" href="//cdnjs.cloudflare.com" />
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx" async></script>
+    
+    <!-- 异常处理 -->
+    <script>
+      // 全局错误处理
+      window.addEventListener('error', function(e) {
+        console.error('Global error:', e.error);
+        // 可以在这里添加错误报告逻辑
+      });
+      
+      // 未捕获的Promise拒绝处理
+      window.addEventListener('unhandledrejection', function(e) {
+        console.error('Unhandled Promise rejection:', e.reason);
+        // 可以在这里添加错误报告逻辑
+      });
+    </script>
+  </body>
+</html>
